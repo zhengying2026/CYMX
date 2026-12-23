@@ -1,0 +1,17 @@
+Model,Set,Brier (original),Log loss (original),Calibration slope (original),Calibration intercept (original),Hosmer-Lemeshow P (original),Brier (recalibrated),Log loss (recalibrated),Calibration slope (recalibrated),Calibration intercept (recalibrated),Hosmer-Lemeshow P (recalibrated),Platt a,Platt b,Fit source
+DT,Training,0.154,0.475,1.000,0.000,1.000,0.154,0.475,1.000,0.000,1.000,0.000,1.000,train
+ENet,Training,0.163,0.502,2.539,1.833,< 0.001,0.158,0.485,1.000,0.000,< 0.001,1.833,2.539,train
+KNN,Training,0.138,0.716,0.086,-0.761,0.949,0.161,0.488,2.394,1.606,< 0.001,-0.989,0.036,oof
+Logistic,Training,0.154,0.477,1.000,0.000,< 0.001,0.154,0.477,1.000,0.000,< 0.001,0.000,1.000,train
+RF,Training,0.163,1.381,0.070,-0.467,< 0.001,0.154,0.472,1.568,0.503,< 0.001,-0.619,0.045,oob
+RSVM,Training,0.162,0.501,1.341,0.394,< 0.001,0.161,0.499,1.000,0.000,< 0.001,0.394,1.341,train
+XGBoost,Training,0.164,0.503,3.138,2.498,< 0.001,0.155,0.478,1.000,0.000,< 0.001,2.498,3.138,train
+Prevalence-only reference (constant training prevalence 22.48%),Training,0.174,0.533,—,—,—,—,—,—,—,—,—,—,—
+DT,Validation,0.160,0.535,0.435,-0.649,0.097,0.160,0.535,0.437,-0.647,0.097,0.000,1.000,train
+ENet,Validation,0.163,0.501,2.816,2.220,< 0.001,0.156,0.480,1.109,0.187,0.164,1.833,2.539,train
+KNN,Validation,0.152,1.102,0.057,-0.797,0.028,0.163,0.496,1.588,0.773,< 0.001,-0.989,0.036,oof
+Logistic,Validation,0.154,0.473,1.083,0.149,0.169,0.154,0.473,1.083,0.149,0.169,0.000,1.000,train
+RF,Validation,0.171,1.707,0.059,-0.507,< 0.001,0.156,0.480,1.313,0.306,< 0.001,-0.619,0.045,oob
+RSVM,Validation,0.163,0.502,1.422,0.531,0.102,0.162,0.499,1.060,0.113,0.334,0.394,1.341,train
+XGBoost,Validation,0.164,0.503,3.370,2.824,< 0.001,0.154,0.475,1.074,0.141,0.338,2.498,3.138,train
+Prevalence-only reference (constant training prevalence 22.48%),Validation,0.174,0.533,—,—,—,—,—,—,—,—,—,—,—

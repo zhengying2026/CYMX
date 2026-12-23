@@ -1,0 +1,8 @@
+Model,Hyperparameter search space,"Grid construction (10-fold CV, seed 42)",Best hyperparameters (as selected)
+DT,"cost_complexity log10 [-6,-1]; min_n [5,10]; tree_depth [3,7]","grid_random, size = 5","Model = Decision Tree (DT); Hyperparameter = cost_complexity=0.000237129402938789, tree_depth=4, min_n=8"
+ENet,"mixture [0,1]; penalty log10 [-5,0]","grid_regular, levels = c(5, 10)","Model = Elastic Net (ENet); Hyperparameter = penalty=1, mixture=0"
+KNN,"neighbors [3,11]","grid_regular, levels = 5",Model = K-Nearest Neighbors (KNN); Hyperparameter = neighbors=9
+RF,"mtry [2,10]; trees [200,500]; min_n [20,50]","grid_regular, levels = c(2, 2, 2)","Model = Random Forest (RF); Hyperparameter = mtry=10, trees=500, min_n=50"
+RSVM,"cost log10 [-5,5]; rbf_sigma log10 [-4,-1]","grid_regular, levels = c(2, 3)","Model = Reduced Support Vector Machine (RSVM); Hyperparameter = cost=0.03125, rbf_sigma=1e-04"
+XGBoost,"mtry [2,8]; min_n [5,20]; tree_depth [1,3]; learn_rate log10 [-3,-1]; loss_reduction log10 [-3,0]; sample_size [0.8,1]","grid_random, size = 10","Model = Extreme Gradient Boosting (XGBoost); Hyperparameter = mtry=3, min_n=14, tree_depth=1, learn_rate=0.00118812481264296, loss_reduction=0.0156839783550399, sample_size=0.951908853510395"
+Logistic,no tuning parameters (glm engine),not applicable,none

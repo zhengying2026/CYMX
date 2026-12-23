@@ -1,0 +1,8 @@
+Definitions and averaging conventions
+Definitions and averaging conventions
+1. Positive class = HR-HPV (High_Risk). All classification metrics are binary and class-explicit — each is computed from the single 2×2 confusion matrix of that model on that data set. No macro / micro / weighted averaging is involved.
+2. Confusion counts (HR-HPV = positive): TP = true positive, FP = false positive, TN = true negative, FN = false negative.
+3. Threshold: the Youden-index cutoff of the TRAINING-set ROC curve (sensitivity + specificity − 1 maximised), applied unchanged to the training and the internal validation set — no per-set re-optimisation. Displayed values are floored (not rounded) at 10 decimals; classification applies the at-or-above-threshold rule to the predicted probability of the HR-HPV-negative (reference) class at full computational precision — patients at or above the threshold are classified as HR-HPV negative and all others as HR-HPV positive — and the floored display reproduces every tabulated count exactly (relevant for thresholds such as KNN's 8/9 = 0.888…, where decimal rounding would shift the decision boundary).
+4. Formulas: Sensitivity = TP/(TP+FN); Specificity = TN/(TN+FP); Accuracy = (TP+TN)/N; Precision (PPV) = TP/(TP+FP); F1 = 2 × Precision × Sensitivity / (Precision + Sensitivity).
+5. Implied accuracy = prevalence × Sensitivity + (1 − prevalence) × Specificity. This equals Accuracy exactly for every model in both sets (|Δ| ≤ 8×10⁻¹⁶), as requested for reconciling classification metrics with confusion matrices.
+6. AUC (threshold-independent) is reported separately in Table 5 / Figure 4 and is not affected by the choice of threshold or positive-class labelling.
